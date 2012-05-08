@@ -11,7 +11,7 @@ Enjoy!
 ## Install the server
 
 ```
-➤ git clone https://github.com/NV/chrome-devtools-autosave-server
+➤ git clone git://github.com/NV/chrome-devtools-autosave-server.git
 ➤ cd chrome-devtools-autosave-server
 ➤ npm link .
 npm http GET https://registry.npmjs.org/commander
