@@ -1,3 +1,3 @@
-[[Troubleshooting]]
-
-The new way to install/update autosave: [[Install from the repository]]
+* [[Troubleshooting]]
+* [[Migration-from-pre-1.2-version]]
+* [[Install from the repository]]
